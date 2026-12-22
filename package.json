@@ -1,6 +1,7 @@
 {
   "name": "yo-mama-jokes",
   "version": "0.1.0",
+  "packageManager": "npm@11.21.3",
   "private": true,
   "scripts": {
     "dev": "astro dev",
