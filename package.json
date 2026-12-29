@@ -1,6 +1,7 @@
 {
   "name": "yo-mama-jokes",
   "version": "0.1.0",
+  "packageManager": "npm@11.21.3",
   "private": true,
   "scripts": {
     "dev": "astro dev",
@@ -10,19 +11,22 @@
     "astro": "astro"
   },
   "dependencies": {
-    "@astrojs/sitemap": "^3.7.3",
-    "astro": "^7.2.8",
-    "undici": "^8.9.0"
+    "@astrojs/sitemap": "^3.7.8",
+    "astro": "^7.5.3",
+    "undici": "^8.14.1"
   },
   "devDependencies": {
-    "@astrojs/check": "^0.9.9",
-    "@axe-core/playwright": "^4.12.1",
-    "@playwright/test": "^1.61.1",
-    "@tailwindcss/vite": "^4.3.3",
-    "ollama": "^0.5.14",
+    "@astrojs/check": "^0.9.12",
+    "@axe-core/playwright": "^4.14.1",
+    "@playwright/test": "^1.66.1",
+    "@tailwindcss/vite": "^4.3.5",
     "tailwindcss": "^4.3.1",
-    "telegraf": "^4.16.3",
-    "typescript": "^5",
-    "wrangler": "^4.131.0"
+    "typescript": "^6",
+    "wrangler": "^4.177.0"
+  },
+  "overrides": {
+    "css-select": "^7.0.0",
+    "css-what": "^8.1.0",
+    "domutils": "^4.1.0"
   }
 }
